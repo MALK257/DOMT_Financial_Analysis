@@ -55,6 +55,9 @@ https://malk257.github.io/DOMT_Financial_Analysis/
 
 ---
 
+![Domty Financial Dashboard](dashboard-preview.png)
+
+
 ## تفاصيل المحاور
 
 <details>
